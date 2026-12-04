@@ -4,3 +4,4 @@ models/
 *.joblib
 synthetic_measurements.csv
 .pytest_cache/
+.venv/

@@ -17,6 +17,20 @@
 
 ## 실행
 
+### 더블클릭으로 실행 (권장)
+미리 [Python 3.10 이상](https://www.python.org/downloads/)만 설치해 두면 됩니다. Windows에서는 설치할 때 **"Add Python to PATH"**를 체크하세요.
+
+| OS | 실행 파일 | 비고 |
+|---|---|---|
+| Windows | `run_windows.bat` 더블클릭 | 앱을 종료하려면 검은 창을 닫으세요 |
+| macOS | `run_mac.command` 더블클릭 | 처음에 "확인되지 않은 개발자" 경고가 뜨면 **우클릭 → 열기**를 누르세요. ZIP으로 받았다면 터미널에서 `chmod +x run_mac.command`를 한 번 실행하세요 |
+| Linux | `./run_mac.command` | |
+
+- 처음 실행할 때는 프로젝트 폴더 안에 전용 Python 환경(`.venv`)을 만들고 패키지를 설치합니다(몇 분). 그 다음부터는 바로 실행됩니다.
+- `requirements.txt`가 바뀌면 다음 실행 때 자동으로 다시 설치합니다.
+- 브라우저가 열리지 않으면 주소창에 `http://localhost:8501`을 입력하세요.
+
+### 직접 실행
 ```bash
 pip install -r requirements.txt
 streamlit run app.py          # 브라우저에서 http://localhost:8501
