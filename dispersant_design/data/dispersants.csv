@@ -1,0 +1,22 @@
+id,name,class,smiles,is_polymer,mw,commercial,notes
+SDS,Sodium dodecyl sulfate,anionic,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],0,288,1,ionic surfactant
+SDBS,Sodium dodecylbenzenesulfonate,anionic,CCCCCCCCCCCCc1ccc(cc1)S(=O)(=O)[O-].[Na+],0,348,1,aromatic ring aids pi-pi adsorption
+SC,Sodium cholate,anionic,C[C@H](CCC(=O)[O-])[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2[C@@H](C[C@H]4[C@@]3(CC[C@H](C4)O)C)O)O)C.[Na+],0,431,1,bile salt; facial amphiphile
+SDOC,Sodium deoxycholate,anionic,C[C@H](CCC(=O)[O-])[C@H]1CC[C@@H]2[C@@]1([C@H](C[C@H]3[C@H]2CC[C@H]4[C@@]3(CC[C@H](C4)O)C)O)C.[Na+],0,415,1,bile salt
+CTAB,Cetyltrimethylammonium bromide,cationic,CCCCCCCCCCCCCCCC[N+](C)(C)C.[Br-],0,364,1,cationic surfactant
+TX100,Triton X-100 (octylphenol ethoxylate),nonionic,CC(C)(C)CC(C)(C)c1ccc(cc1)OCOCCOCCOCCOCCOCCOCCOCCOCCOO,0,625,1,nonionic; aromatic head
+TWEEN80,Polysorbate 80 (simplified),nonionic,CCCCCCCC/C=C\CCCCCCCC(=O)OCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOO,0,1310,1,SMILES simplified to oleate-PEG20
+BRIJ58,Polyoxyethylene(20) cetyl ether,nonionic,CCCCCCCCCCCCCCCCOCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOCCOO,0,1124,1,C16E20
+F127,Poloxamer 407 (oligomer repr.),polymer_nonionic,OCCOCCOCCOCCOCC(C)OCC(C)OCC(C)OCC(C)OCCOCCOCCOCCO,1,12600,1,PEO-PPO-PEO; representative oligomer
+PVP,Polyvinylpyrrolidone K30,polymer_nonionic,CC(N1CCCC1=O)CC(N1CCCC1=O)CC(N1CCCC1=O)CC(N1CCCC1=O)C,1,40000,1,representative tetramer
+PEG,Polyethylene glycol 2000,polymer_nonionic,OCOCCOCCOCCOCCOCCOCCOCCOCCOCCOO,1,2000,1,no anchor group - weak dispersant
+CMC,Sodium carboxymethyl cellulose,polymer_anionic,OCC1OC(OC2C(O)C(O)C(OCC(=O)[O-])OC2CO)C(O)C(O)C1OCC(=O)[O-].[Na+].[Na+],1,90000,1,representative dimer
+PSS,Sodium polystyrene sulfonate,polymer_anionic,CC(c1ccc(cc1)S(=O)(=O)[O-])CC(c1ccc(cc1)S(=O)(=O)[O-])CC(c1ccc(cc1)S(=O)(=O)[O-])C.[Na+].[Na+].[Na+],1,70000,1,aromatic polyelectrolyte
+PAA,Sodium polyacrylate,polymer_anionic,CC(C(=O)[O-])CC(C(=O)[O-])CC(C(=O)[O-])CC(C(=O)[O-])C.[Na+].[Na+].[Na+].[Na+],1,5100,1,common for oxides
+SNF,Naphthalene sulfonate formaldehyde condensate,polymer_anionic,[O-]S(=O)(=O)c1ccc2cc(Cc3ccc4cc(S(=O)(=O)[O-])ccc4c3)ccc2c1.[Na+].[Na+],1,5000,1,representative dimer
+PBA,1-Pyrenebutyric acid,anionic,OC(=O)CCCc1ccc2ccc3cccc4ccc1c2c34,0,288,1,strong pi-pi anchor
+PSA,Sodium 1-pyrenesulfonate,anionic,[O-]S(=O)(=O)c1ccc2ccc3cccc4ccc1c2c34.[Na+],0,302,1,strong pi-pi anchor
+PYR_PEG,"Pyrene-PEG (amide, ~PEG10)",nonionic,O=C(CCCc1ccc2ccc3cccc4ccc1c2c34)NCCOCOCCOCCOCCOCCOCCOCCOCCOCCOC,0,750,0,research compound; pi-pi anchor + steric tail
+OA,Oleic acid,anionic,CCCCCCCC/C=C\CCCCCCCC(=O)O,0,282,1,for nonpolar solvents
+OAM,Oleylamine,cationic,CCCCCCCC/C=C\CCCCCCCCN,0,267,1,for nonpolar solvents
+PIBSI,Polyisobutylene succinimide (repr.),polymer_nonionic,CC(C)(C)CC(C)(C)CC(C)(C)CC(C)(C)CC(C)(C)CC(C)(C)CC(C)(C)CC1CC(=O)N(CCNCCNCCN)C1=O,1,2000,1,oil-phase dispersant; representative

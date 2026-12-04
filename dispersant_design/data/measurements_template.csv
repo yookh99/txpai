@@ -1,0 +1,2 @@
+record_id,source,particle_id,solvent_id,dispersant_id,dispersant_smiles,particle_wt_pct,dispersant_ratio,sonication_j_per_ml,temperature_c,ph,stability_30d,d50_nm,zeta_mv,viscosity_cp,notes
+EX-0001,doi:10.xxxx/xxxx,MWCNT,WATER,SDBS,,0.5,1.0,500,25,7.0,,,,,example row - fill with measured values

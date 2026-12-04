@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+models/
+*.joblib
+synthetic_measurements.csv
+.pytest_cache/
