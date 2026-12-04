@@ -37,6 +37,11 @@ echo [3/3] Starting the app. Your browser will open http://localhost:8501
 echo       The first start trains the default model - about 30 seconds.
 echo       Close this window to stop the app.
 ".venv\Scripts\python.exe" -m streamlit run app.py
+if errorlevel 1 (
+    echo.
+    echo The app stopped with an error. Check the messages above.
+    pause
+)
 goto :eof
 
 :fail
