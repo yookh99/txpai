@@ -4,6 +4,11 @@ rem First run creates a private Python environment (.venv) and installs packages
 setlocal
 cd /d "%~dp0"
 
+rem The launcher must sit in the project folder next to app.py and requirements.txt.
+if not exist "requirements.txt" goto missing
+if not exist "app.py" goto missing
+if not exist "dispersant_design\__init__.py" goto missing
+
 set "PY="
 py -3 -c "import sys; sys.exit(sys.version_info < (3, 10))" >nul 2>nul
 if not errorlevel 1 set "PY=py -3"
@@ -47,5 +52,19 @@ goto :eof
 :fail
 echo.
 echo Setup failed. Check the messages above - often a network or proxy problem.
+pause
+exit /b 1
+
+:missing
+echo.
+echo Project files were not found in this folder:
+echo     %CD%
+echo.
+echo run_windows.bat must be inside the full project folder, next to app.py and requirements.txt.
+echo  - Downloaded a ZIP?  Right-click the ZIP, choose "Extract All", then run the .bat
+echo    from the extracted folder. Do not run it from inside the ZIP window.
+echo  - Downloaded only the .bat file?  Download the whole project instead:
+echo    https://github.com/yookh99/txpai/archive/refs/heads/claude/dispersant-design-model-m0edl7.zip
+echo.
 pause
 exit /b 1

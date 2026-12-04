@@ -3,6 +3,14 @@
 # First run creates a private Python environment (.venv) and installs packages.
 cd "$(dirname "$0")" || exit 1
 
+if [ ! -f requirements.txt ] || [ ! -f app.py ] || [ ! -f dispersant_design/__init__.py ]; then
+  echo "이 폴더에서 프로젝트 파일을 찾을 수 없습니다: $(pwd)"
+  echo "run_mac.command는 app.py, requirements.txt와 같은 프로젝트 폴더 안에 있어야 합니다."
+  echo "ZIP으로 받았다면 압축을 모두 푼 뒤, 풀린 폴더에서 실행하세요."
+  read -r -p "Enter 키를 누르면 닫힙니다..."
+  exit 1
+fi
+
 PY=""
 for c in python3 python; do
   if command -v "$c" >/dev/null 2>&1 && "$c" -c 'import sys; sys.exit(sys.version_info < (3, 10))' 2>/dev/null; then
