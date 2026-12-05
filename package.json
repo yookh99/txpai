@@ -1,0 +1,19 @@
+{
+  "name": "txpai-approval",
+  "version": "0.1.0",
+  "private": true,
+  "description": "베터리얼 전자결재·근태관리 시스템 (시제품)",
+  "main": "server/index.js",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "dev": "node --no-warnings --watch server/index.js",
+    "test": "node --no-warnings --test test/*.test.js",
+    "e2e": "node --no-warnings test/e2e.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
