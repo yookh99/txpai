@@ -15,6 +15,17 @@ npm start          # http://localhost:3000
 - 데이터는 `data/approval.db`에 저장됩니다. 지우면 예시 데이터로 다시 시작합니다.
 - 환경변수: `PORT`(기본 3000), `DB_FILE`(DB 파일 경로)
 
+## 브라우저 체험판
+
+서버 없이 브라우저 안에서만 돌아가는 체험판을 만들 수 있습니다. `server/` 코드를 그대로 브라우저용으로 묶고(SQLite는 sql.js), 화면의 `/api` 요청을 브라우저 안에서 처리합니다. 데이터는 그 브라우저(localStorage)에만 저장됩니다.
+
+```bash
+node demo/build.js            # dist-demo/ 에 index.html, demo.js, app.js 생성
+node test/demo-smoke.js       # 체험판 작동 확인 (Playwright)
+```
+
+체험판에서는 파일 내려받기와 인쇄가 막혀 있어, CSV는 표 미리보기로, 첨부는 안내로 대신합니다.
+
 ## 테스트
 
 ```bash

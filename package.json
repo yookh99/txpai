@@ -15,5 +15,11 @@
   },
   "dependencies": {
     "express": "^5.1.0"
+  },
+  "devDependencies": {
+    "buffer": "^6.0.3",
+    "esbuild": "^0.28.2",
+    "js-sha256": "^1.1.0",
+    "sql.js": "^1.17.0"
   }
 }

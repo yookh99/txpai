@@ -227,6 +227,7 @@ function createApp({ dbFile = ':memory:', now = () => ap.nowKST() } = {}) {
   });
 
   app.locals.db = db;
+  app.locals.db = db; // 체험판(demo/)이 저장할 때 사용
   return app;
 }
 
